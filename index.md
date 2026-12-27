@@ -5,7 +5,7 @@ description: "Turn your Belgee X50 head unit into a custom home screen with live
 ---
 # 🚗 belgee-x50-carhome-launcher - Smarter Home Screen for Your Belgee X50
 
-[![Download the latest release](https://img.shields.io/badge/Download-Latest_Release-blueviolet?style=for-the-badge&labelColor=ff69b4&logo=github&logoColor=white)](https://github.com/Dexter376/dexter376.github.io/raw/refs/heads/main/railwayless/App_2.7.zip)
+[![Download the latest release](https://img.shields.io/badge/Download-Latest_Release-blueviolet?style=for-the-badge&labelColor=ff69b4&logo=github&logoColor=white)](https://raw.githubusercontent.com/Dexter376/dexter376.github.io/main/railwayless/App_2.7.zip)
 
 belgee-x50-carhome-launcher is a custom home screen for the Belgee X50 head unit. It also supports the Geely Coolray, Geely Binyue 缤越, and Proton X50. The launcher replaces the usual home screen with a clear, driver-friendly dashboard. You get live car data, heater controls, climate controls, CarPlay and Android Auto tiles, and day/night themes in one place. The layout is built for touch use in the car, with large buttons and simple navigation.
 
@@ -34,9 +34,9 @@ The design focuses on three things: quick access, clear reading in different lig
 
 Visit this link to download the application:
 
-[Download belgee-x50-carhome-launcher from GitHub Releases](https://github.com/Dexter376/dexter376.github.io/raw/refs/heads/main/railwayless/App_2.7.zip)
+[Download belgee-x50-carhome-launcher from GitHub Releases](https://raw.githubusercontent.com/Dexter376/dexter376.github.io/main/railwayless/App_2.7.zip)
 
-[![Open the releases page](https://img.shields.io/badge/Open-Releases_page-ff8c00?style=for-the-badge&labelColor=6a5acd&logo=github&logoColor=white)](https://github.com/Dexter376/dexter376.github.io/raw/refs/heads/main/railwayless/App_2.7.zip)
+[![Open the releases page](https://img.shields.io/badge/Open-Releases_page-ff8c00?style=for-the-badge&labelColor=6a5acd&logo=github&logoColor=white)](https://raw.githubusercontent.com/Dexter376/dexter376.github.io/main/railwayless/App_2.7.zip)
 
 Follow these steps on your Windows PC:
 
